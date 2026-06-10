@@ -1,8 +1,8 @@
-# 🫁 OncoLung
+# 🫁 OncoLungAI
 
 ### AI-Powered Lung Cancer Risk Assessment using Machine Learning
 
-OncoLung is a machine learning-powered healthcare application designed to assess lung cancer risk using patient demographics, lifestyle habits, and clinical symptoms.
+OncoLungAI is a machine learning-powered healthcare application designed to assess lung cancer risk using patient demographics, lifestyle habits, and clinical symptoms.
 
 Built using a Random Forest Classifier and deployed through Streamlit, the platform provides real-time risk predictions and probability-based assessments through an interactive web interface.
 
@@ -136,23 +136,6 @@ The model successfully identified the majority of positive lung cancer cases whi
 * Scikit-Learn
 * Streamlit
 * Joblib
-
----
-
-## 📂 Project Structure
-
-```bash
-OncoLung/
-│
-├── app.py
-├── OncoLung.ipynb
-├── oncolung_model.pkl
-├── features.pkl
-├── lung_cancer_dataset.csv
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
 
 ---
 
