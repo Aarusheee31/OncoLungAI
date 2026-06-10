@@ -4,7 +4,7 @@ import joblib
 
 
 st.set_page_config(
-    page_title="OncoLung",
+    page_title="OncoLungAI",
     page_icon="🫁",
     layout="wide"
 )
@@ -13,7 +13,7 @@ st.set_page_config(
 model = joblib.load("oncolung_model.pkl")
 
 
-st.title("🫁 OncoLung")
+st.title("🫁 OncoLungAI")
 st.subheader("AI-Powered Lung Cancer Risk Assessment")
 
 st.markdown("""
